@@ -1,7 +1,7 @@
 # Gitflow
 ***
 ## Verantwoordelijkheden:
-* Lead artist: Lynn 
+* Lead artist: Miles
 * Lead developer: Cas
 * Scrum master: Ruben
 * Notulisten: Quinn & Cas
