@@ -2,7 +2,7 @@
 * DRY (Don't Repeat Yourself)
 
 * Open Closed Principal (Classes, modules, functions etc.):
-* Single Responsibility (Elke functie heeft maar 1 functie 🤓)
+* Single Responsibility (Elke functie heeft maar 1 functie)
 
 * Access modifiers (public, private en protected)
 
