@@ -8,7 +8,7 @@
 
 * Inheritance: wanneer 2 classes dezelfde functies of variabelen nodig hebben.
 
-### Code name conventions:
+### Code naming conventions:
 * Class namen zijn PascalCase.
 * “public” variabelen zijn PascalCase.
 * “private” variabelen zijn camelCase.
