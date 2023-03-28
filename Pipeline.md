@@ -7,7 +7,7 @@
 # Github
 * Als er aan een To-Do gewerkt gaat worden wordt er een aparte branch voor aangemaakt.  
 * Branches worden gemerged met de main branch als het voldoet aan de "[Definition of Done](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Definition-of-Done)".  
-* Elke sprint word er een versie gepushed vanaf de develop branch naar de main branch, dus daar komen alleen volledige versies op.
+* Elke sprint word er een versie gepushed vanaf de development branch naar de main branch, dus daar komen alleen volledige versies op.
 * Elke feature branch wordt eerst gechecked door middel van een pull request voordat die in de develop branch gemerged wordt, de pull request wordt altijd gedaan door een andere developer.
 * Wanneer er een main versie gepushed wordt vanaf de development branch naar de main branch (na elke sprint), worden de oude feature branches verwijderd.
 # Art opleveren
