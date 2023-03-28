@@ -6,7 +6,7 @@
 
 * Access modifiers (public, private en protected)
 
-* Inheritance: wanneer 2 classes dezelfde functies, variabelen of functies nodig hebben.
+* Inheritance: wanneer 2 classes dezelfde functies of variabelen nodig hebben.
 
 ### Code name conventions:
 * Class namen zijn PascalCase.
