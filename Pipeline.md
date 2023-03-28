@@ -1,8 +1,8 @@
 # Trello (planning)
 ### User story conventions:
-* Elke user story word aangegeven als “Als speler, …”, “Als developer, …”.  
-* Elke user story heeft To-do's die gelinked gelinked eraan staan (subtasks).  
-* Elke user story heeft een label die de prioriteit aangeeft.  ### 
+* Elke user story begint met: “Als speler," of “Als developer," etc.  
+* Elke user story heeft To-do's die gelinked eraan staan (subtasks).  
+* Elke user story heeft een label die de prioriteit aangeeft.
 # Trello Workflow
 # Github
 * Als er aan een To-Do gewerkt gaat worden wordt er een aparte branch voor aangemaakt.  
