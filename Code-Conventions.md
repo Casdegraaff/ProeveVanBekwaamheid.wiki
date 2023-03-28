@@ -8,6 +8,7 @@
 
 * Inheritance: wanneer 2 classes dezelfde functies of variabelen nodig hebben.
 
+* Gebruikt TMP(TextMeshPro) als je text in de UI zet.
 ### Code naming conventions:
 * Class namen zijn PascalCase.
 * “public” variabelen zijn PascalCase.
