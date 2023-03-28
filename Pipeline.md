@@ -1,5 +1,5 @@
 # Trello (planning)
-### User story conventions:
+# User story conventions:
 * Elke user story begint met: “Als speler," of “Als developer," etc.  
 * Elke user story heeft To-do's die gelinked eraan staan (subtasks).  
 * Elke user story heeft een label die de prioriteit aangeeft.
