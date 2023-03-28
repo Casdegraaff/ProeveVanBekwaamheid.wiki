@@ -17,3 +17,5 @@
 * Class namen zeggen precies wat het doet en zijn concreet .
 * Comments boven je code om aan te geven wat elk stukje doet.
 
+### UI conventions:
+* Gebruikt TMP(TextMeshPro) als je text in de UI zet.
