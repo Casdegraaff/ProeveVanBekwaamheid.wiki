@@ -4,6 +4,11 @@
 * Elke user story heeft To-do's die gelinked eraan staan (subtasks).  
 * Elke user story heeft een label die de prioriteit aangeeft.
 ## Trello Workflow
+* Userstory worden aangemaakt aan de hand van het concept.
+* Dan op basis van de userstory worden er To-do's gemaakt.
+* To-do's worden gelinkt aan een persoon.
+* Als een To-do's klaar is wordt hij naar checken gezet.
+* Na het checken wordt hij naar done gezet. 
 # Github
 * Als er aan een To-Do gewerkt gaat worden wordt er een aparte branch voor aangemaakt.  
 * Branches worden gemerged met de main branch als het voldoet aan de "[Definition of Done](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Definition-of-Done)".  
