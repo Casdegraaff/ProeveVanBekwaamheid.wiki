@@ -10,10 +10,13 @@
 * Als een To-do gedaan is wordt hij naar review/feedback/testing gezet.
 * Na het checken wordt hij naar done gezet. 
 # Github
-* Als er aan een To-Do gewerkt gaat worden wordt er een aparte branch voor aangemaakt.  
+* Als er aan een To-Do gewerkt gaat worden, wordt er een aparte branch voor aangemaakt.  
 * Branches worden gemerged met de main branch als het voldoet aan de "[Definition of Done](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Definition-of-Done)".  
 * Elke sprint word er een versie gepushed vanaf de development branch naar de main branch, dus daar komen alleen volledige versies op.
 * Elke feature branch wordt eerst gechecked door middel van een pull request voordat die in de development branch gemerged wordt, de pull request wordt altijd gedaan door een andere developer.
 * Wanneer er een main versie gepushed wordt vanaf de development branch naar de main branch (na elke sprint), worden de oude feature branches verwijderd.
-# Art opleveren
-# Implementeren
+# Art opleveren/implementeren
+* Bij de implementatie van art wordt er een aparte branch voor aangemaakt.
+* Als de artist de assets zelf kan implemten mag dat, anders helpt een van de developers mee.
+* Zodra het in de game zit wordt het gepushed naar GitHub met een pull request.
+* deze pull request wordt gemerged in de development branch.
