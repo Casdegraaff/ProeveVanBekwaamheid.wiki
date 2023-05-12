@@ -17,8 +17,8 @@
 * aan het einde van elke sprint, wordt alles gepushed naar development. Daarna wordt er een release van gemaakt.
 * Wanneer er een main versie gepushed wordt vanaf de development branch naar de main branch (einde van het project), worden de oude feature branches verwijderd.
 # Art opleveren/implementeren
+### De volledige [Art Pipeline](https://docs.google.com/document/d/1UMBvgEr-7PVGkNEIOAwYO08P88UdJ7Fz6YbMjrq55bE/edit)
 * Bij de implementatie van art wordt er een aparte branch voor aangemaakt.
 * Als de artist de assets zelf kan implemten mag dat, anders helpt een van de developers mee.
 * Zodra het in de game zit wordt het gepushed naar GitHub met een pull request.
 * deze pull request wordt gemerged in de development branch.
-* [Art Pipeline](https://docs.google.com/document/d/1UMBvgEr-7PVGkNEIOAwYO08P88UdJ7Fz6YbMjrq55bE/edit)
