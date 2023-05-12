@@ -21,3 +21,4 @@
 * Als de artist de assets zelf kan implemten mag dat, anders helpt een van de developers mee.
 * Zodra het in de game zit wordt het gepushed naar GitHub met een pull request.
 * deze pull request wordt gemerged in de development branch.
+* [Art Pipeline](https://docs.google.com/document/d/1UMBvgEr-7PVGkNEIOAwYO08P88UdJ7Fz6YbMjrq55bE/edit)
