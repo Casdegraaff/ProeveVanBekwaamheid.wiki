@@ -8,13 +8,13 @@ Het concept die wij hebben bedacht voor de gemeente Amsterdam:
 
 Wij hebben ervoor gekozen om 2 verschillende trainingen te maken die je kan spelen.
 
-## Phising email game
+### Phising email game
 
 In deze training ben je voor emails aan het checken in je outlook mailbox.
 Het is jouw taak om goed de emails door te lezen en te zeggen of ze echt zijn of compleet nep.
 Je mag zelf de volgorde kiezen waarin je de emails checkt.
 
-## Cybersecurity trivia
+### Cybersecurity trivia
 
 in deze training beantwoordt je vragen over cybersecurity termen en situaties.
 Voor elke goed beantwoordde vraag krijg je een punt voor je eindscore.
