@@ -4,11 +4,28 @@ De klant voor dit project is de gemeente van Amsterdam. Zij hebben aan ons gevra
 
 # Functioneel concept
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+Het concept die wij hebben bedacht voor de gemeente Amsterdam:
+
+Wij hebben ervoor gekozen om 2 verschillende trainingen te maken die je kan spelen.
+
+## Phising email game
+
+In deze training ben je voor emails aan het checken in je outlook mailbox.
+Het is jouw taak om goed de emails door te lezen en te zeggen of ze echt zijn of compleet nep.
+Je mag zelf de volgorde kiezen waarin je de emails checkt.
+
+## Cybersecurity trivia
+
+in deze training beantwoordt je vragen over cybersecurity termen en situaties.
+Voor elke goed beantwoordde vraag krijg je een punt voor je eindscore.
+
+
 
 # functioneel ontwerp
 
-### UI onderdelen:
+Het functionele ontwerp kan worden opgesplitst in meerdere onderdelen:
+
+### UI:
 * [Fake login scherm](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Functioneel-Ontwerp/#fake-login-scherm)
 * [Dialogue system](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Functioneel-Ontwerp/#dialogue-system)
 
@@ -24,34 +41,36 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 
 ### Fake login Scherm
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+Voordat je uberhaubt de kans krijgt om één van de trainingen te doen moet je eerst door deze login heen. De login pagina bestaat uit een gebruikersnaam en een wachtwoord. Ook is er een overslaan knop onderin het scherm. 
 
+Als jij inlogt met ingevulde gegevens krijg je een melding. Deze melding vertelt je dat het niet altijd een goed idee is om zomaar je persoonlijke gegevens in te vullen. Hierna opent hij de main menu. Als jij op de overslaan knop drukt gebeurd er niks en ga je meteen naar de main menu.
 
 ### Dialogue system
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
-
+De dialogue system werkt als een pop-up tekstblok in beide trainingen. Voordat je aan de training kan beginnen geeft hij een kleine uitleg over de bedoeling van de game. Ook als je een fout maakt in je training komt hij tevoorschijn. Hij verteld je precies waarom je keuze fout was.
 
 # Email game:
 
 ### Inbox
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+In de phishing email game begin je met een volle Outlook mail inbox. Hierin heb je een hele lijst aan emails die jij moet gaan checken. Je kan ze aanklikken om te openen. De bedoeling is dat je door alle mails heen gaat.
 
 ### Emails met real en fake buttons
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
-
+In de emails heb je twee knoppen (1 voor echt, 1 voor nep) die je moet gebruiken om aan te geven of de mail echt of nep is. 
 
 # Quiz game:
 
 ### Trivia vragen
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+In de quiz game heb je multiple choice vragen over verschillende soorten cybersecurity onderwerpen. 
+Voorbeelden van de soort vragen zijn: 
+* Wat betekend deze cybersecurity term? 
+* Wat voor actie onderneem je in deze situatie? 
 
 ### Score
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+Voor elke goed beantwoorde vraag krijg je een punt. Aan het einde van de game krijg je een totale score gebasseerd op de max haalbare punten. Dit systeem zorgt ervoor dat je de game opnieuw kan spelen en je score kunt verbeteren.
 
 
 
