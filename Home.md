@@ -1,8 +1,8 @@
 # Examen wiki
 ***
 **Hier vind je de links naar de volgende producten:**
-* [Functioneel design](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Functioneel-Ontwerp)
-* [Technisch design](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Technisch-Ontwerp)
+* [Functioneel design](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Functioneel-design)
+* [Technisch design](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Technisch-design)
 * [Definition of Done](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Definition-of-Done)
 * [Code Conventions voor het project](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Code-Conventions)
 * [Pipeline van het project](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Pipeline)
