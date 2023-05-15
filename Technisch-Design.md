@@ -2,9 +2,9 @@
 
 Wij hebben ervoor gekozen om alle gameplay mechanics heel erg simpel in design te houden. Ook zijn ze zo geschreven dat een andere developer er makkelijk aan door zou kunnen werken.
 
-# Technisch ontwerp
+# Technisch design
 
-Het technisch ontwerp kan worden opgesplitst in meerdere onderdelen:
+Het technisch design kan worden opgesplitst in meerdere onderdelen:
 
 ### UI:
 * [Monitor animaties](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Technisch-Ontwerp/#monitor-animaties)
