@@ -35,9 +35,9 @@ Met de dialogue system kan je op bepaalde momenten door een trigger van de spele
 
 # Email game:
 
-### Healthbar
+### Healthbar & game over
 
-Om een beetje stress te geven aan de speler is er een healthbar in de game. Elke keer als de speler een vraag fout beantwoordt gaat er een beetje health van de healthbar af. Als hij helemaal leeg is verliest de speler de game. Deze mechanic zorgt ervoor dat de speler goed de tijd neemt met het doorlezen van de emails en ze te keuren.
+Elke keer als de speler een vraag fout beantwoordt gaat er een beetje health van de healthbar af. Als hij helemaal leeg is verliest de speler de game. Nu krijgt de speler een kans om de game opnieuw te proberen.
 
 # Quiz game:
 
