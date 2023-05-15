@@ -32,6 +32,7 @@ Het functionele ontwerp kan worden opgesplitst in meerdere onderdelen:
 ### Email game onderdelen:
 * [Inbox](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Functioneel-Ontwerp/#inbox)
 * [Emails met real en fake buttons](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Functioneel-Ontwerp/#emails-met-real-en-fake-buttons)
+* [Healthbar](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Functioneel-Ontwerp/#healthbar)
 
 ### Quiz game onderdelen:
 * [Trivia vragen](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Functioneel-Ontwerp/#trivia-vragen)
@@ -58,6 +59,10 @@ In de phishing email game begin je met een volle Outlook mail inbox. Hierin heb 
 ### Emails met real en fake buttons
 
 In de emails heb je twee knoppen (1 voor echt, 1 voor nep) die je moet gebruiken om aan te geven of de mail echt of nep is. 
+
+### Healthbar
+
+Om een beetje stress te geven aan de speler is er een healthbar in de game. Deze mechanic zorgt ervoor dat de speler goed de tijd neemt met het doorlezen van de emails en ze te keuren.
 
 # Quiz game:
 
