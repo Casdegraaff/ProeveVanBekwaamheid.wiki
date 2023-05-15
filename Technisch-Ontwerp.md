@@ -8,6 +8,7 @@ Het technisch ontwerp kan worden opgesplitst in meerdere onderdelen:
 
 ### UI:
 * [Monitor animaties](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Technisch-Ontwerp/#monitor-animaties)
+* [Dialogue system](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Technisch-Ontwerp/#dialogue-system)
 
 ### Email game onderdelen:
 * [Healthbar](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Technisch-Ontwerp/#healthbar)
@@ -18,6 +19,10 @@ Het technisch ontwerp kan worden opgesplitst in meerdere onderdelen:
 # UI:
 
 ### Monitor animaties
+
+
+
+### Dialogue system
 
 
 
