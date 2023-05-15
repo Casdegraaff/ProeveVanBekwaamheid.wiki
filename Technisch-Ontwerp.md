@@ -20,12 +20,12 @@ Het technisch ontwerp kan worden opgesplitst in meerdere onderdelen:
 
 ### Monitor animaties
 
-Hover:
+**Hover:**
 
 Als de speler met de muis over een van de monitoren gaat veranderd hij van kleur en komt er een tekst boven te staan met de naam van de game.
 Dit geeft de speler wat meer informatie over de keuze die hij gaat maken.
 
-Games:
+**Games:**
 
 Als de speler een van de games kiest, speelt er een animatie af die inzoomt op de monitor. Zodra de animatie afgelopen is opend de game, dit zorgt ervoor dat de transitie van menu naar game erg vloeiend is voor de speler.
 
