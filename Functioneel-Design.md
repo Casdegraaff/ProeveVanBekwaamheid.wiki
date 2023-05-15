@@ -21,9 +21,9 @@ Voor elke goed beantwoordde vraag krijg je een punt voor je eindscore.
 
 
 
-# functioneel ontwerp
+# functioneel deisgn
 
-Het functionele ontwerp kan worden opgesplitst in meerdere onderdelen:
+Het functioneel design kan worden opgesplitst in meerdere onderdelen:
 
 ### UI:
 * [Fake login scherm](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Functioneel-Ontwerp/#fake-login-scherm)
