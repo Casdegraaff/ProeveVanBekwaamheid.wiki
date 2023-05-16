@@ -64,6 +64,10 @@ In de emails heb je twee knoppen (1 voor echt, 1 voor nep) die je moet gebruiken
 
 Om een beetje stress te geven aan de speler is er een healthbar in de game. Deze mechanic zorgt ervoor dat de speler goed de tijd neemt met het doorlezen van de emails en ze te keuren.
 
+<br><br><br>
+
+<img src="https://cdn.discordapp.com/attachments/744949183479283785/1108163393673756855/Algorithm_flowchart_example_1.0.png" data-canonical-src="https://cdn.discordapp.com/attachments/744949183479283785/1108163393673756855/Algorithm_flowchart_example_1.0.png" width="960" height="923" />
+
 # Quiz game:
 
 ### Trivia vragen
@@ -76,6 +80,10 @@ Voorbeelden van de soort vragen zijn:
 ### Score
 
 Voor elke goed beantwoorde vraag krijg je een punt. Aan het einde van de game krijg je een totale score gebasseerd op de max haalbare punten. Dit systeem zorgt ervoor dat je de game opnieuw kan spelen en je score kunt verbeteren.
+
+<br><br><br>
+
+<img src="https://cdn.discordapp.com/attachments/744949183479283785/1108161274866585670/Algorithm_flowchart_example_2.0.png" data-canonical-src="https://cdn.discordapp.com/attachments/744949183479283785/1108161274866585670/Algorithm_flowchart_example_2.0.png" width="959" height="999" />
 
 
 
