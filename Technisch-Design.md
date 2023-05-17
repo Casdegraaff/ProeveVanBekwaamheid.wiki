@@ -27,13 +27,16 @@ Dit geeft de speler wat meer informatie over de keuze die hij gaat maken.
 
 **Games:**
 
-Als de speler een van de games kiest, speelt er een animatie af die inzoomt op de monitor. Zodra de animatie afgelopen is opend de game, dit zorgt ervoor dat de transitie van menu naar game erg vloeiend is voor de speler.
+Als de speler een van de games kiest, speelt er een animatie af die inzoomt op de monitor. Zodra de animatie afgelopen is opent de game, dit zorgt ervoor dat de transitie van menu naar game erg vloeiend is voor de speler.
 
 <img src="https://cdn.discordapp.com/attachments/744949183479283785/1108304972455616582/Animation.PNG" data-canonical-src="https://cdn.discordapp.com/attachments/744949183479283785/1108304972455616582/Animation.PNG" width="919" height="200" />
 
 ### Dialogue system
 
-Met de dialogue system kan je op bepaalde momenten door een trigger van de speler een tekst pop-up tevoorschijn laten komen. De tekst die de speler te zien krijgt staat al vast, maar is wel veranderbaar. 
+Met de dialogue system kan je op een bepaalde trigger, zoals knoppen en collisions, een NPC-script neerzetten. Je kunt in de inspector waar de NPC-script is geplaatst de naam en dialoog toevoegen, daarna als de trigger is geactiveerd komt er een textbox tevoorschijn met de naam en dialoog die is toegevoegd in de inspector.
+
+<img src="https://media.discordapp.net/attachments/889445941717897246/1108316409857056879/image.png" />
+ <img src="https://media.discordapp.net/attachments/889445941717897246/1108322333736841278/image.png" width="550" height"450" />
 
 # Email game:
 
