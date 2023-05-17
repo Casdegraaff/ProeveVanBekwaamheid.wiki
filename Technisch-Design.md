@@ -29,6 +29,8 @@ Dit geeft de speler wat meer informatie over de keuze die hij gaat maken.
 
 Als de speler een van de games kiest, speelt er een animatie af die inzoomt op de monitor. Zodra de animatie afgelopen is opend de game, dit zorgt ervoor dat de transitie van menu naar game erg vloeiend is voor de speler.
 
+<img src="https://cdn.discordapp.com/attachments/744949183479283785/1108304972455616582/Animation.PNG" data-canonical-src="https://cdn.discordapp.com/attachments/744949183479283785/1108304972455616582/Animation.PNG" width="919" height="200" />
+
 ### Dialogue system
 
 Met de dialogue system kan je op bepaalde momenten door een trigger van de speler een tekst pop-up tevoorschijn laten komen. De tekst die de speler te zien krijgt staat al vast, maar is wel veranderbaar. 
