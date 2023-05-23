@@ -6,6 +6,9 @@
 ![SingleRespnsibility](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/91df9212-6b5f-4ae5-8eea-33cf3725bbd4)
 
 * Access modifiers (public, private en protected)
+
+![AccesModifiers](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/cbc69f3a-c98a-4b09-b811-13b425b28a37)
+
 * Inheritance: wanneer 2 classes dezelfde functies of variabelen nodig hebben.
 
 ### Code naming conventions:
