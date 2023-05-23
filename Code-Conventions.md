@@ -2,7 +2,9 @@
 * DRY (Don't Repeat Yourself)
 * Open Closed Principal (Classes, modules, functions etc.):
 * Single Responsibility (Elke functie heeft maar 1 functie)
+
 ![SingleRespnsibility](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/91df9212-6b5f-4ae5-8eea-33cf3725bbd4)
+
 * Access modifiers (public, private en protected)
 * Inheritance: wanneer 2 classes dezelfde functies of variabelen nodig hebben.
 
