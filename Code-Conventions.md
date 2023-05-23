@@ -1,6 +1,9 @@
 ### Code conventions:
 * DRY (Don't Repeat Yourself)
 * Open Closed Principal (Classes, modules, functions etc.):
+
+![OpenAndClosed](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/6cbe328d-0ef7-4459-8277-d016217d8cb0)
+
 * Single Responsibility (Elke functie heeft maar 1 functie)
 
 ![SingleRespnsibility](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/91df9212-6b5f-4ae5-8eea-33cf3725bbd4)
