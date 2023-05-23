@@ -28,7 +28,13 @@
 ![private](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/498fc7e8-ca39-44bb-893a-abfe5908e105)
 
 * Functie namen zijn PascalCase, maar de parameters/argumenten/variabels zijn camelCase.
+
+![Functionname](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/5222a8e8-b01c-4a6d-af5d-31fbc996fefb)
+
 * Class namen zeggen precies wat het doet en zijn concreet .
+
+![Exactly](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/e6d4e913-522c-4880-bd8d-708725adb9cd)
+
 * Comments boven je code om aan te geven wat elk stukje doet.
 
 ### UI conventions:
