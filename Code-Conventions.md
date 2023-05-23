@@ -19,6 +19,9 @@
 
 ### Code naming conventions:
 * Class namen zijn PascalCase.
+
+![ClassNames](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/bae19432-a2a3-4b64-aae0-a108eb9447e2)
+
 * “public” variabelen zijn PascalCase.
 
 ![Public](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/40ad5b9f-25ac-4b9f-8b6b-0b3a8510b291)
