@@ -14,6 +14,9 @@
 
 * Inheritance: wanneer 2 classes dezelfde functies of variabelen nodig hebben.
 
+![1](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/f1378f77-6fe1-4bab-857b-189c0dbff3d0)
+![File2](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/074c5644-cd00-4a41-9174-d50611feb5eb)
+
 ### Code naming conventions:
 * Class namen zijn PascalCase.
 * “public” variabelen zijn PascalCase.
