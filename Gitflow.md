@@ -13,7 +13,7 @@
   De naam van branches moet goed vertellen waar de branch voor gebruikt word (Fixes, Nieuwe functies, art implemteren etc.).
 
 * ### **Commits**
-  Tijdens het maken van een commit werd dat meteen aan het team vertelt wat de commmit inhield en wat er veranderdt werd. De commits werden gebundeld in een pull reqeust.
+ Bij het maken van een commit word dat meteen gemeld aan het team. Daar word vertelt wat voor commit het is bijvoorbeeld: Art implemteren, Nieuwe functie of muziek toegevoegt. Al deze commmits worden gebundeld in een pull reqeust. 
 
 * ### **Pull requests**
   Wij hebben gebruik gemaakt van pull requests zodat wij elkaars commits kunnen reviewen voordat ze in de main komen.
