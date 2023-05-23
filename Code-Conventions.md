@@ -2,7 +2,7 @@
 * DRY (Don't Repeat Yourself)
 * Open Closed Principal (Classes, modules, functions etc.):
 
-![OpenAndClosed](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/6cbe328d-0ef7-4459-8277-d016217d8cb0)
+![DRY](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/2833f24a-7e99-455c-9abe-79fc0cb5e1c5)
 
 * Single Responsibility (Elke functie heeft maar 1 functie)
 
