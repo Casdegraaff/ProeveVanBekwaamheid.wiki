@@ -20,7 +20,13 @@
 ### Code naming conventions:
 * Class namen zijn PascalCase.
 * “public” variabelen zijn PascalCase.
+
+![Public](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/40ad5b9f-25ac-4b9f-8b6b-0b3a8510b291)
+
 * “private” variabelen zijn camelCase.
+
+![private](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/498fc7e8-ca39-44bb-893a-abfe5908e105)
+
 * Functie namen zijn PascalCase, maar de parameters/argumenten/variabels zijn camelCase.
 * Class namen zeggen precies wat het doet en zijn concreet .
 * Comments boven je code om aan te geven wat elk stukje doet.
