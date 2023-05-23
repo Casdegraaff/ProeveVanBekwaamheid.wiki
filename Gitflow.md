@@ -10,13 +10,16 @@
   Wij maken voor elke aparte taak een nieuwe branch aan, voor bijvoorbeeld: een nieuwe minigame, art implementatie, score toevoegen aan de games, De applicatie android vriendelijk maken etc.
 
 * ### **Branch namen**
+  De naam van branches moet goed vertellen waar de branch voor gebruikt word (Fixes, Nieuwe functies, art implemteren etc.).
 
 * ### **Commits**
+  Tijdens het maken van een commit werd dat meteen aan het team vertelt wat de commmit inhield en wat er veranderdt werd, De commits werden gebundeld in een pull reqeust.
 
 * ### **Pull requests**
   Wij hebben gebruik gemaakt van pull requests zodat wij elkaars commits kunnen reviewen voordat ze in de main komen.
   
 * ### **Changes pullen**
+  
 
 ## Hoe wij bepaalde issues hebben opgelost:
 * ### **Merge errors**
