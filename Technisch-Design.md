@@ -6,14 +6,14 @@ Wij hebben ervoor gekozen om alle gameplay mechanics heel erg simpel in design t
 
 Het technisch design kan worden opgesplitst in meerdere onderdelen:
 
-### UI:
+### UI, Quinn:
 * [Monitor animaties](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Technisch-Ontwerp/#monitor-animaties)
 * [Dialogue system](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Technisch-Ontwerp/#dialogue-system)
 
-### Email game onderdelen:
+### Email game onderdelen, Quinn en Ruben:
 * [Healthbar](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Technisch-Ontwerp/#healthbar)
 
-### Quiz game onderdelen:
+### Quiz game onderdelen, Cas:
 * [Random vragen](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Technisch-Ontwerp/#random-vragen)
 
 # UI:
