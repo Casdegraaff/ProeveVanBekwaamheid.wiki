@@ -9,5 +9,4 @@
 * [Gitflow van het project](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Gitflow)
 * [Notulen](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Notulen)
 * [Agile planning](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Agile-Planning)
-* [Visual sheets](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Visual-Sheets)
 * [Testfootage](https://github.com/Casdegraaff/ProeveVanBekwaamheid/wiki/Testfootage)
