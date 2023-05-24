@@ -44,12 +44,7 @@ Met de dialogue system kan je op een bepaalde trigger, zoals knoppen en collisio
 
 Elke keer als de speler een vraag fout beantwoordt gaat er een beetje health van de healthbar af. Als hij helemaal leeg is verliest de speler de game. Nu krijgt de speler een kans om de game opnieuw te proberen.
 
-![Healtbar2 0](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/5779c07d-1b15-40e9-8e9d-a87b8a450800)
-![LoseScreen](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/565d1312-ce10-407a-8c79-516e65fe8d7a)
-
 # Quiz game:
 ### Random vragen en score
 
 De quiz game is bedoeld om meerdere keren te spelen. Als jij door de hele quiz heen bent gegaan kan je precies zien hoeveel punten je hebt gehaald. De speler wilt natuurlijk de max score halen, dus blijft spelen totdat alle vragen goed zijn beantwoord. Hierdoor hebben wij ervoor gekozen om de quiz vragen in een random volgorde te vragen elke keer als je het speelt.
-
-![Score](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/3d40b117-05a2-4657-877a-1e06fd3eb354)
