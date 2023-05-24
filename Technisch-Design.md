@@ -50,4 +50,6 @@ Elke keer als de speler een vraag fout beantwoordt gaat er een beetje health van
 # Quiz game:
 ### Random vragen en score
 
-De quiz game is bedoeld om meerdere keren te spelen. Als jij door de hele quiz heen bent gegaan kan je precies zien hoeveel punten je hebt gehaald. De speler wilt natuurlijk de max score halen, dus blijft spelen totdat alle vragen goed zijn beantwoord. Hierdoor hebben wij ervoor gekozen om de quiz vragen in een random volgorde te vragen elke keer als je het speelt. 
+De quiz game is bedoeld om meerdere keren te spelen. Als jij door de hele quiz heen bent gegaan kan je precies zien hoeveel punten je hebt gehaald. De speler wilt natuurlijk de max score halen, dus blijft spelen totdat alle vragen goed zijn beantwoord. Hierdoor hebben wij ervoor gekozen om de quiz vragen in een random volgorde te vragen elke keer als je het speelt.
+
+![Score](https://github.com/Casdegraaff/ProeveVanBekwaamheid/assets/54802902/3d40b117-05a2-4657-877a-1e06fd3eb354)
