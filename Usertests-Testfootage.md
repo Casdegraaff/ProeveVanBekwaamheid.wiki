@@ -22,7 +22,22 @@ Over het algemeen ging deze test erg goed. Voor haar was het belangrijkste dat d
 - Beter visueel effect bij het beantwoorden van een quiz vraag
       
 ### Usertest 4 (Dick Bond):        
-Link: https://www.youtube.com/watch?v=ErEqdmTew5c     
+Link: https://www.youtube.com/watch?v=ErEqdmTew5c 
+
+Wat ik tijdens deze usertest goed te zien kreeg was dat de tester veel problemen had met wat hij moet doen en waar te klikken.
+Wat ik nog meer zag was dat hij niet helemaal begreep wat er gevraagd werd van hem ook vond hij dat bijvoorbeeld de vragen van de
+quizgame vrij onduidelijk waren en dat hij vaak moest gokken. 
+
+**Positieve Feedback punten:**
+- Aankleding van de game was goed 
+- De game waren wel uitdagend 
+
+**Negatieve feedback punten:**
+
+- Tekst door elkaar bij de quizgame
+- Duidelijkere uitleg wat je moet doen en waar je moet klikken
+- Een antwoordt bij de quizgame als je het echt niet weet  
+  
 ### Usertest 5 (Britt de Graaf):        
 Link: https://www.youtube.com/watch?v=IcKWzOzqgOw    
 
