@@ -1,7 +1,8 @@
 ## Usertests:         
 ### Usertest 1 (Marcel Dudink):            
 Link: https://www.youtube.com/watch?v=zzJQg7qciGg          
-Link: https://www.youtube.com/watch?v=5mceCqM0gEA      
+Link: https://www.youtube.com/watch?v=5mceCqM0gEA    
+    
 Marcel kon zonder uitleg vlot en met gemak door het begin van de game heen,   
 waarbij hij de inlogscherm oversloeg en doorging naar de living room.   
 hij vondt de userinterface makkelijk te begrijpen en snapte wat hij moest doen.   
