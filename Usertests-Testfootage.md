@@ -1,9 +1,24 @@
 ## Usertests:         
-### Usertest 1 (Marcel Dudink):          
-Link: https://www.youtube.com/watch?v=zzJQg7qciGg        
-Link: https://www.youtube.com/watch?v=5mceCqM0gEA    
+### Usertest 1 (Marcel Dudink):            
+Link: https://www.youtube.com/watch?v=zzJQg7qciGg          
+Link: https://www.youtube.com/watch?v=5mceCqM0gEA      
+Marcel kon zonder uitleg vlot en met gemak door het begin van de game heen,   
+waarbij hij de inlogscherm oversloeg en doorging naar de living room.   
+hij vondt de userinterface makkelijk te begrijpen en snapte wat hij moest doen.   
+Marcel deed eerst de email game waarbij hij gelijk een bug vondt. Die bug was dat je de emails kon kiezen en beoordelen zelfs als er nog dialoog staat.  
+  
+verder ging hij met gemak door de email game heen en deed het zelf verassend goed vanwege zijn eigen ervaring met scammers en phishers op zijn    
+persoonlijke mail.  
+Hij had wel een opmerking dat hij liever de email van de afzender had willen zien, aangezien hij vanuit dat meestal beoordeeld of de email fraude is of niet.  
+Hij had verder geen opmerkingen over de emailgame en zei alleen dat je er aan moest wennen. Hij vondt de game zelfs redelijk leuk en leerzaam.  
+
+In de tweede video ging marcel verder met de quiz game,   
+Hij vondt de vragen interresant en goed, volgens hem had hij alleen moeite met 4 vanwege dat hij te weinig achter een computer zit.  
+de test was daarna vlot afgelopen.  
+
 ### Usertest 2 (Wendy Knijn):          
-Link: https://www.youtube.com/watch?v=iNjzRp4Y_MQ       
+Link: https://www.youtube.com/watch?v=iNjzRp4Y_MQ    
+     
 ### Usertest 3 (Mara van Limbeek):          
 Link: https://www.youtube.com/watch?v=O2RZsIFoDWw
 
