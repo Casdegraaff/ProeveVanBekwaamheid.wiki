@@ -39,7 +39,19 @@ quizgame vrij onduidelijk waren en dat hij vaak moest gokken.
 - Een antwoordt bij de quizgame als je het echt niet weet  
   
 ### Usertest 5 (Britt de Graaf):        
-Link: https://www.youtube.com/watch?v=IcKWzOzqgOw    
+Link: https://www.youtube.com/watch?v=IcKWzOzqgOw
+
+Wat ik tijdens deze usertest goed te zien kreeg dat ze goed wist waar en hoe ze moest navigeren door de game. Wat ik ook goed te zien kreeg is dat zei de uitleg
+duidelijk begreep en op basis daarvan de games ging spelen. Wat de tester wel zei als verbeterpunt is dat sommige tekst door elkaar stond. 
+
+**Positieve Feedback punten:**
+- Nette uitstraling 
+- Duidelijk waar je moest klikken
+- Duidelijk wat je moest doen
+
+**Negatieve Feedback punten:**
+- Tekst wat door elkaar
+- Inlogscherm was onduidelijk  
 
 ## Conclusie:
 
