@@ -16,6 +16,15 @@ In de tweede video ging marcel verder met de quiz game,
 Hij vondt de vragen interresant en goed, volgens hem had hij alleen moeite met 4 vanwege dat hij te weinig achter een computer zit.  
 de test was daarna vlot afgelopen.  
 
+**Positieve Feedback punten:**  
+- User interface was overzichtelijk en Duidelijk  
+- games waren interesant en leerzaam  
+- Onderwerp was makkelijk te begrijpen  
+
+**Negatieve feedback punten:**  
+- Geen emailadres bij de mails   
+- zonder kennis zijn de quizvragen moeilijk  
+
 ### Usertest 2 (Wendy Knijn):          
 Link: https://www.youtube.com/watch?v=iNjzRp4Y_MQ    
      
