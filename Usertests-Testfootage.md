@@ -26,8 +26,27 @@ de test was daarna vlot afgelopen.
 - Geen emailadres bij de mails   
 - zonder kennis zijn de quizvragen moeilijk  
 
-### Usertest 2 (Wendy Knijn):          
-Link: https://www.youtube.com/watch?v=iNjzRp4Y_MQ    
+### Usertest 2 (Wendy Knijn):            
+Link: https://www.youtube.com/watch?v=iNjzRp4Y_MQ      
+
+Wendy had moeite met het vinden van de games zonder aanwijzing dat de monitoren klikbaar waren.   
+Ze vondt dat als je een pijltje bij de monitor had dat je beter kon zien waar op je moet klikken.  
+Ze ging daarna de email game spelen, die zij redelijk goed deed.  
+Ze vondt de email game informatief maar wel lang duren. daarnaast vondt ze de user interface wel fijn en duidelijk.  
+Persoonlijk zou ze de game korter willen hebben maar vondt het naarnaast wel leuk.  
+Daarna ging ze verder met de quiz game, maar vondt deze moeilijk aangezien ze zelf weinig ervaring had met cybersecurity,   
+en had graag een uitleg gewilt over het onderwerp en waarom haar antwoord goed of fout waren.  
+   
+**Positieve Feedback punten:**  
+- email game was uitdagend en leuk  
+- user interface buiten de livingroom was duidelijk  
+- Game was makkelijk te begrijpen.  
+  
+**Negatieve feedback punten:**  
+- Onduidelijk dat je op de monitoren kan drukken voor de game  
+- email game duurde te lang  
+- Zonder kennis is de game moeilijk  
+- Quiz moest meer uitleggen waarom iets goed of fout was.  
      
 ### Usertest 3 (Mara van Limbeek):          
 Link: https://www.youtube.com/watch?v=O2RZsIFoDWw
